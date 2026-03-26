@@ -7,4 +7,5 @@
 - Tự động clone thông tin công ty đã thực tập.
 
 
-     
+Mục đích: để trường tạo ra một cơ sở dữ liệu portfolio cho sinh viên làm reference để dùng trong cv xin việc. Đông thời khuyến kích sv trong các hoạt động và sk của trường
+để có thể làm đẹp tiểu sử của mình.
